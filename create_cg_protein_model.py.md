@@ -7,13 +7,13 @@ This script is used to create the CG prtoein model .psf .top .cor and .prm files
 <br>:warning: Make sure `shared_files/` is located in the parent folder of `CG_protein_parameterization` (i.e., `../CG_protein_parameterization`).
 <br>:warning: Make sure the input pdb file has no missing atoms/residues. For the input pdb file that has missing atoms/residues, user needs to predict the missing portions of the protein by using, for example, [Modeller](https://salilab.org/modeller/) prior to coarsen-grain it.
 <br>:warning: Make sure the input pdb file has regular residue names and atom names. Note that some residue and atom names of the pdb files generated from simulation softewares (like Amber and Charmm) are usually changed, for example, HIS will be changed to HIE for Amber and O and OXT of C-terminal residue will be changed to OT1 and OT2 for Charmm. Users need to change those names back to regular before run this script. Otherwise, the output structure will have breoken backbone and missing residues/atoms. 
-<br>:warning: For a very large protein, you may get an error from Parmed `RecursionError: maximum recursion depth exceeded in comparison`. To resolve this issue, increase the system recursion limit by changing the number in [line #10](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/create_cg_protein_model.py#L10) of the source code.
+<br>:warning: For a very large protein, you may get an error from Parmed `RecursionError: maximum recursion depth exceeded in comparison`. To resolve this issue, increase the system recursion limit by changing the number in [line #10](../blob/master/CG_protein_parameterization/create_cg_protein_model.py#L10) of the source code.
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
 | [`openmm`](http://openmm.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html) | None | [`Stride`](http://webclu.bio.wzw.tum.de/stride/) |
 
-Source code can be found [here](../blob/master/CG_protein_parameterization/create_cg_protein_model.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/create_cg_protein_model).
+Source code can be found [here](../blob/master/CG_protein_parameterization/create_cg_protein_model.py). A demo of this script can be found [here](../tree/master/example/create_cg_protein_model).
 
 #### 2. Syntax
 ```bash
