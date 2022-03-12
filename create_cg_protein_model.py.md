@@ -13,7 +13,7 @@ This script is used to create the CG prtoein model .psf .top .cor and .prm files
 | ------ | ------ | ------ |
 | [`openmm`](http://openmm.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html) | None | [`Stride`](http://webclu.bio.wzw.tum.de/stride/) |
 
-Source code can be found [here](../../blob/master/CG_protein_parameterization/create_cg_protein_model.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/create_cg_protein_model).
+Source code can be found [here](../blob/master/CG_protein_parameterization/create_cg_protein_model.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/create_cg_protein_model).
 
 #### 2. Syntax
 ```bash
