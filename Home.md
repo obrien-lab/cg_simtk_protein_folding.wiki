@@ -1,1 +1,49 @@
-Welcome to the cg_simtk_protain_folding wiki!
+This is the home page of the wiki. Please click the following links to see the help wiki of the scripts.
+
+- CG_protein_parameterization/
+   - [create_cg_protein_model.py](help_wiki/create_cg_protein_model.py)
+   - [parse_cg_prm.py](help_wiki/parse_cg_prm.py)
+   - [parallel_temperature_REX.py](help_wiki/parallel_temperature_REX.py)
+   - [opt_temp.pl](help_wiki/opt_temp.pl)
+   - [check_sampling.pl](help_wiki/check_sampling.pl)
+   - [analysis_folding_stability.pl](help_wiki/analysis_folding_stability.pl)
+   - [run_REX_LD.py](help_wiki/run_REX_LD.py)
+   - [scan_nscal_REX.pl](help_wiki/scan_nscal_REX.pl)
+   - [opt_nscal.pl](help_wiki/opt_nscal.pl)
+   - [temperature_quenching.py](help_wiki/temperature_quenching.py)
+   - [T_quench.pl](help_wiki/T_quench.pl)
+   - [analysis_Tq.pl](help_wiki/analysis_Tq.pl)
+- CG_ribosome_parameterization/
+   - [gen_50S_pdb.py](help_wiki/gen_50S_pdb.py)
+   - [fix_orein_50S_pdb.py](help_wiki/fix_orein_50S_pdb.py)
+   - [fix_orein_60S_pdb.py](help_wiki/fix_orein_60S_pdb.py)
+   - [create_cg_ribosome_model.py](help_wiki/create_cg_ribosome_model.py)
+   - [truncate_ribosome.py](help_wiki/truncate_ribosome.py)
+   - [gen_ribosome_FF.py](help_wiki/gen_ribosome_FF.py)
+- Continuous_synthesis_protocol/
+   - [continuous_synthesis_v6.py](help_wiki/continuous_synthesis_v6.py)
+   - [ribosome_traffic](help_wiki/ribosome_traffic)
+   - [visualize_cont_synth.py](help_wiki/visualize_cont_synth.py)
+- Post_translational_folding/
+   - [post_trans_single_run.py](help_wiki/post_trans_single_run.py)
+   - [PTP_setup.pl](help_wiki/PTP_setup.pl)
+- Backmapping/
+   - [backmap.py](help_wiki/backmap.py)
+   - [parse_cg_cacb_prm.py](help_wiki/parse_cg_cacb_prm.py)
+- Analysis_protocol/
+   - [get_Ep_from_dcd.py](help_wiki/get_Ep_from_dcd.py)
+   - [calc_native_contact_fraction.pl](help_wiki/calc_native_contact_fraction.pl)
+   - [calc_entanglement_number.pl](help_wiki/calc_entanglement_number.pl)
+   - [calc_cont_synth_qbb_vs_T.py](help_wiki/calc_cont_synth_qbb_vs_T.py)
+   - [calc_cont_synth_G_vs_T.py](help_wiki/calc_cont_synth_G_vs_T.py)
+   - [mrna_silent_mutation.pl](help_wiki/mrna_silent_mutation.pl)
+   - [get_co_trans_order_parameters.py](help_wiki/get_co_trans_order_parameters.py)
+   - [build_co_trans_kinetic_model.py](help_wiki/build_co_trans_kinetic_model.py)
+   - [co_trans_JS_divergence.py](help_wiki/co_trans_JS_divergence.py)
+   - [get_post_trans_order_parameters.py](help_wiki/get_post_trans_order_parameters.py)
+   - [build_post_trans_kinetic_model.py](help_wiki/build_post_trans_kinetic_model.py)
+   - [post_trans_JS_divergence.py](help_wiki/post_trans_JS_divergence.py)
+   - [get_co_post_folding_pathways.py](help_wiki/get_co_post_folding_pathways.py)
+   - [get_solubility.py](help_wiki/get_solubility.py)
+   - [get_state_probability.py](help_wiki/get_state_probability.py)
+   - [calc_specific_activity.py](help_wiki/calc_specific_activity.py)
