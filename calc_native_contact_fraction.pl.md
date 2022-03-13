@@ -5,7 +5,7 @@ This script calculates Q vs. time for a given post-translational folding traject
 | ------ | ------ | ------ |
 | None | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/calc_native_contact_fraction.pl). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/calc_native_contact_fraction).
+Source code can be found [here](../blob/master/Analysis_protocol/calc_native_contact_fraction.pl). A demo of this script can be found [here](../tree/master/example/calc_native_contact_fraction).
 
 #### 2. Syntax
 ```bash
