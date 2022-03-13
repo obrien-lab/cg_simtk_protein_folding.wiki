@@ -6,7 +6,7 @@ This script backmaps the CG C&alpha; structure to its corresponding all-atom (AA
 | ------ | ------ | ------ |
 | [`openmm`](http://openmm.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`mdtraj`](http://mdtraj.org/) | [`create_cg_protein_model.py`](create_cg_protein_model.py)<br>[`parse_cg_cacb_prm.py`](parse_cg_cacb_prm.py) | [`PD2`](https://github.com/jmacdona/pd2_public)<br>[`Pulchra`](http://cssb.biology.gatech.edu/skolnick/files/PULCHRA/index.html) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Backmapping/backmap.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/backmap).
+Source code can be found [here](../blob/master/Backmapping/backmap.py). A demo of this script can be found [here](../tree/master/example/backmap).
 
 :warning: In case that the user fail to install PD2, set `-p 1` to skip using PD2 and use only Pulchra to reconstruct backbone and sidechains. This code is only used for backmapping a single chain. Backmapping muliple chains in a single pdb file will automatically connect the termini across chains. User can save each chain into seperate pdb files and backmap for each.
 
