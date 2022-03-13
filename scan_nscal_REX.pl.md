@@ -5,7 +5,7 @@ This is an automated script to scan the protein folding stability profile as cha
 | ------ | ------ | ------ |
 | None | [`create_cg_protein_model.py`](create_cg_protein_model.py)<br>[`opt_temp.pl`](opt_temp.pl)<br>[`parse_cg_prm.py`](parse_cg_prm.py)<br>[`run_REX_LD.py`](run_REX_LD.py)<br>[`parallel_temperature_REX.py`](parallel_temperature_REX.py)<br>[`analysis_folding_stability.pl`](analysis_folding_stability.pl) | [`Stride`](http://webclu.bio.wzw.tum.de/stride/) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/scan_nscal_REX.pl). 
+Source code can be found [here](../blob/master/CG_protein_parameterization/scan_nscal_REX.pl). 
 
 #### 2. Syntax
 ```bash
