@@ -5,7 +5,7 @@ This script runs a Langevin dynamics (LD) simulation for the CG protein model. T
 | ------ | ------ | ------ |
 | [`openmm`](http://openmm.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html) | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/run_REX_LD.py).
+Source code can be found [here](../blob/master/CG_protein_parameterization/run_REX_LD.py).
 
 #### 2. Syntax
 ```bash
