@@ -5,7 +5,7 @@ This script optimize the temperature windows for pt-REMD simulation to ensure th
 | ------ | ------ | ------ |
 | None | [`analysis_folding_stability.pl`](./analysis_folding_stability.pl)<br>[`parallel_temperature_REX.py`](./parallel_temperature_REX.py) | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/opt_temp.pl). 
+Source code can be found [here](../blob/master/CG_protein_parameterization/opt_temp.pl). 
 
 #### 2. Syntax
 - To optimize the temperature windows on local machine
