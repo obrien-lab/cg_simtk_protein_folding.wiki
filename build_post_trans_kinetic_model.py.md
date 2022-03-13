@@ -66,6 +66,7 @@ if_sample = 1
 ```
 
 #### 5. Workflow
+
 ```mermaid
 graph TD;
   A[Order parameters Q_act and G] -->|k-means clustering| B(Discrete trajectories of microstates)
