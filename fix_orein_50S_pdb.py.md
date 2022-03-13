@@ -5,7 +5,7 @@ This script adds missing atoms and rotates/translates the subunits to a desired 
 | ------ | ------ | ------ |
 | [`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`pdbfixer`](https://github.com/openmm/pdbfixer) | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_ribosome_parameterization/fix_orein_50S_pdb.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/fix_orein_50S_pdb).
+Source code can be found [here](../blob/master/CG_ribosome_parameterization/fix_orein_50S_pdb.py). A demo of this script can be found [here](../tree/master/example/fix_orein_50S_pdb).
 
 #### 2. Syntax
 ```bash
