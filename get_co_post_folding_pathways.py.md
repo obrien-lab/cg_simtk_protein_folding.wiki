@@ -8,7 +8,7 @@ This script combines the discrete metastable states trajectories and analyzes th
 | ------ | ------ | ------ |
 | None | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/get_co_post_folding_pathways.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/get_co_post_folding_pathways).
+Source code can be found [here](../blob/master/Analysis_protocol/get_co_post_folding_pathways.py). A demo of this script can be found [here](../tree/master/example/get_co_post_folding_pathways).
 
 #### 2. Syntax
 ```bash
