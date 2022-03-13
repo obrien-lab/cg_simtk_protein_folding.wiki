@@ -5,7 +5,7 @@ This script is used to generate a movie for the continuous synthesis process sim
 | ------ | ------ | ------ |
 | [`mdtraj`](http://mdtraj.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html) | [`backmap.py`](./backmap.py)<br>`render_ecoli_RNC.tcl`<br>`render_yeast_RNC.tcl` | [`imagemagick`](https://imagemagick.org/index.php)<br>[`vmd`](https://www.ks.uiuc.edu/Research/vmd/) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Continuous_synthesis_protocol/visualize_cont_synth.py). 
+Source code can be found [here](../blob/master/Continuous_synthesis_protocol/visualize_cont_synth.py). 
 
 #### 2. Syntax
 ```bash
