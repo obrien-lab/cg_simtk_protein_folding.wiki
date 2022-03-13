@@ -5,7 +5,7 @@ This script is used to train collision diameters of CG ribosome beads from given
 | ------ | ------ | ------ |
 | [`parmed`](http://parmed.github.io/ParmEd/html/index.html) | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_ribosome_parameterization/gen_ribosome_FF.py). 
+Source code can be found [here](../blob/master/CG_ribosome_parameterization/gen_ribosome_FF.py). 
 
 #### 2. Syntax
 ```bash
@@ -16,7 +16,7 @@ gen_ribosome_FF.py
 #### 3. Basic theory
 The interactions between rRNA beads (R) and the nascent chain beads (NC) are only non-bonding interactions that have the form
 
-<img src="https://latex.codecogs.com/svg.image?\inline&space;E^{\text{R-NC}}&space;=&space;E_{\text{elec}}^{\text{R-NC}}&space;+&space;\sum{\varepsilon_{ij}[13(\frac{R_{ij}}{r_{ij}})^{12}-18(\frac{R_{ij}}{r_{ij}})^{10}+4(\frac{R_{ij}}{r_{ij}})^6]},&space;&space;" title="equation" /> (Eq. 1)
+<img src="https://latex.codecogs.com/svg.image?\inline&space;E^{\text{R-NC}}&space;=&space;E_{\text{elec}}^{\text{R-NC}}&space;+&space;\sum{\varepsilon_{ij}[13(\frac{R_{ij}}{r_{ij}})^{12}-18(\frac{R_{ij}}{r_{ij}})^{10}+4(\frac{R_{ij}}{r_{ij}})^6]},&space;&space;" title="equation" /> ......(Eq. 1)
 
 where ![equation](https://latex.codecogs.com/svg.image?\inline&space;R_{ij}&space;=&space;R_i&space;+&space;R_j). 
 
