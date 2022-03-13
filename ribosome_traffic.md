@@ -1,6 +1,6 @@
 #### 1. Introduction
 This executable is used to estimate the real codon translation time by taking into account of the ribosome traffic effects[[1]](#1). The output real codon translation time is in seconds.
-<br>:warning: This is a compiled Fortran executable (can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Continuous_synthesis_protocol/ribosome_traffic)). If the shared libraries are mismatching/not found when you run this executable on your machine (for example, `error while loading shared libraries: libgfortran.so.3`), please contact [O'Brien Lab](https://obrien.vmhost.psu.edu/) to obtain the source code and compile it on your machine.
+<br>:warning: This is a compiled Fortran executable (can be found [here](../blob/master/Continuous_synthesis_protocol/ribosome_traffic)). If the shared libraries are mismatching/not found when you run this executable on your machine (for example, `error while loading shared libraries: libgfortran.so.3`), please contact [O'Brien Lab](https://obrien.vmhost.psu.edu/) to obtain the source code and compile it on your machine.
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
