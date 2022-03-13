@@ -1,11 +1,11 @@
 #### 1. Introduction
-This script runs parallel temperature replica exchange molecular dynamics (pt-REMD) simulation[^1]. This simulation is parallelized using multiple CPU processors. 
+This script runs parallel temperature replica exchange molecular dynamics (pt-REMD) simulation[[1]](#1). This simulation is parallelized using multiple CPU processors. 
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
 | [`openmm`](http://openmm.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`mdtraj`](http://mdtraj.org/) | [`parse_cg_prm.py`](parse_cg_prm.py) | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/parallel_temperature_REX.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/parallel_temperature_REX).
+Source code can be found [here](../blob/master/CG_protein_parameterization/parallel_temperature_REX.py). A demo of this script can be found [here](../tree/master/example/parallel_temperature_REX).
 
 #### 2. Syntax
 ```bash
@@ -85,6 +85,6 @@ restart = 1
 nsteps_start = 99000
 ```
 #### 5. References
-[^1]: Sugita, Y., & Okamoto, Y. (1999). Replica-exchange molecular dynamics method for protein folding. Chemical physics letters, 314(1-2), 141-151. https://doi.org/10.1016/S0009-2614(99)01123-9
+<a id="1">[1]</a>: Sugita, Y., & Okamoto, Y. (1999). Replica-exchange molecular dynamics method for protein folding. Chemical physics letters, 314(1-2), 141-151. https://doi.org/10.1016/S0009-2614(99)01123-9
 
 
