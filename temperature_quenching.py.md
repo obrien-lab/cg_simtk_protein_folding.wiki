@@ -5,7 +5,7 @@ This script runs temperature quenching simulation where the system is first heat
 | ------ | ------ | ------ |
 | [`openmm`](http://openmm.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html) | [`parse_cg_prm.py`](parse_cg_prm.py) | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/temperature_quenching.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/temperature_quenching).
+Source code can be found [here](../blob/master/CG_protein_parameterization/temperature_quenching.py). A demo of this script can be found [here](../tree/master/example/temperature_quenching).
 
 #### 2. Syntax
 ```bash
