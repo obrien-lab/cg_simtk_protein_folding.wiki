@@ -5,7 +5,7 @@ This script creates the CG model[^1], including .psf, .top and .cor files, for t
 | ------ | ------ | ------ |
 | [`parmed`](http://parmed.github.io/ParmEd/html/index.html) | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_ribosome_parameterization/create_cg_ribosome_model.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/create_cg_ribosome_model).
+Source code can be found [here](../blob/master/CG_ribosome_parameterization/create_cg_ribosome_model.py). A demo of this script can be found [here](../tree/master/example/create_cg_ribosome_model).
 
 #### 2. Syntax
 ```bash
