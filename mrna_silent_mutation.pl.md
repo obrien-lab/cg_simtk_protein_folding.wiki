@@ -5,7 +5,7 @@ This script is used to do silent mutation for a given mRNA sequence and a mutati
 | ------ | ------ | ------ |
 | None | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/mrna_silent_mutation.pl). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/mrna_silent_mutation).
+Source code can be found [here](../blob/master/Analysis_protocol/mrna_silent_mutation.pl). A demo of this script can be found [here](../tree/master/example/mrna_silent_mutation).
 
 #### 2. Syntax
 ```bash
