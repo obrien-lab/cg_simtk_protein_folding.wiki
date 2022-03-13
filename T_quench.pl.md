@@ -7,7 +7,7 @@ This will automatically submit a job on PSU ACI cluster for a given number of tr
 | ------ | ------ | ------ |
 | None | [`create_cg_protein_model.py`](create_cg_protein_model.py)<br>[`temperature_quenching.py`](temperature_quenching.py) | [`Stride`](http://webclu.bio.wzw.tum.de/stride/) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/T_quench.pl). 
+Source code can be found [here](../blob/master/CG_protein_parameterization/T_quench.pl). 
 
 #### 2. Syntax
 ```bash
