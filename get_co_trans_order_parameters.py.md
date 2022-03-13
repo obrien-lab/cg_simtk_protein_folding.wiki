@@ -5,7 +5,7 @@ This script collect the pre-calculated order parameters ![equation](https://late
 | ------ | ------ | ------ |
 | None | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/get_co_trans_order_parameters.py).
+Source code can be found [here](../blob/master/Analysis_protocol/get_co_trans_order_parameters.py).
 
 #### 2. Syntax
 ```bash
