@@ -5,7 +5,7 @@ This script analyzes the results of temperature quenching simulations, fit a sin
 | ------ | ------ | ------ |
 | None | None | [`matlab`](https://www.mathworks.com/products/matlab.html) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/analysis_Tq.pl).
+Source code can be found [here](../blob/master/CG_protein_parameterization/analysis_Tq.pl).
 
 #### 2. Syntax
 ```bash
