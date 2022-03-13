@@ -6,7 +6,7 @@ This script checks the sampling quality for a pt-REMD simulation. It will genera
 | ------ | ------ | ------ |
 | None | None | [`pywham`](http://pywham.net/)<br>[`matlab`](https://www.mathworks.com/products/matlab.html) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/check_sampling.pl). 
+Source code can be found [here](../blob/master/CG_protein_parameterization/check_sampling.pl). 
 
 #### 2. Syntax
 ```bash
