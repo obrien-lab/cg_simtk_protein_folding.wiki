@@ -5,7 +5,7 @@ This script is used to truncate the CG ribosome produced by [create_cg_ribosome_
 | ------ | ------ | ------ |
 | [`parmed`](http://parmed.github.io/ParmEd/html/index.html) | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_ribosome_parameterization/truncate_ribosome.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/truncate_ribosome).
+Source code can be found [here](../blob/master/CG_ribosome_parameterization/truncate_ribosome.py). A demo of this script can be found [here](../tree/master/example/truncate_ribosome).
 
 #### 2. Syntax
 ```bash
