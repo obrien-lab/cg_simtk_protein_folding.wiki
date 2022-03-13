@@ -5,7 +5,7 @@ This script is used to calculate Q vs. time for CSP trajectoris.
 | ------ | ------ | ------ |
 | [`mdtraj`](http://mdtraj.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html) | [`calc_native_contact_fraction.pl`](./calc_native_contact_fraction.pl) | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/calc_cont_synth_qbb_vs_T.py). 
+Source code can be found [here](../blob/master/Analysis_protocol/calc_cont_synth_qbb_vs_T.py). 
 
 #### 2. Syntax
 ```bash
