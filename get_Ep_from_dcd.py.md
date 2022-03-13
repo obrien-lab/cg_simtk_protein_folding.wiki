@@ -5,7 +5,7 @@ This script gets potential energies from a dcd trajectory using OpenMM for a [C&
 | ------ | ------ | ------ |
 | [`openmm`](http://openmm.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`mdtraj`](http://mdtraj.org/) | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/get_Ep_from_dcd.py). 
+Source code can be found [here](../blob/master/Analysis_protocol/get_Ep_from_dcd.py). 
 
 #### 2. Syntax
 ```bash
