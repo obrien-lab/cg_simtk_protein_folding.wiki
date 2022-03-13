@@ -5,7 +5,7 @@ This script is used to run a single trajectory of post-translational folding. Us
 | ------ | ------ | ------ |
 | [`openmm`](http://openmm.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`mdtraj`](http://mdtraj.org/) | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Post_translational_folding/post_trans_single_run.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/post_trans_single_run).
+Source code can be found [here](../blob/master/Post_translational_folding/post_trans_single_run.py). A demo of this script can be found [here](../tree/master/example/post_trans_single_run).
 
 #### 2. Syntax
 ```bash
