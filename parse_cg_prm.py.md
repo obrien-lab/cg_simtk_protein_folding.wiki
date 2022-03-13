@@ -5,7 +5,7 @@ This script converts the Charmm parameter .prm file of a C&alpha; model to a Ope
 | ------ | ------ | ------ |
 | `lxml`<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html) | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/parse_cg_prm.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/parse_cg_prm).
+Source code can be found [here](../blob/master/CG_protein_parameterization/parse_cg_prm.py). A demo of this script can be found [here](../tree/master/example/parse_cg_prm).
 
 #### 2. Syntax
 ```bash
