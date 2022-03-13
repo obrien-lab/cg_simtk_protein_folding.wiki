@@ -1,5 +1,5 @@
 #### 1. Introduction
-This script estimates the specific activities, as well as the errors and p-value, by using the ![equation](https://latex.codecogs.com/svg.image?\inline&space;\Delta&space;G^{\ddagger}) obtained from [Activation Energy Estimation Workflow](https://git.psu.edu/obrien/yang_jiang/activation-energy-estimation-workflow) and the state probabilities obtained from [`get_state_probability.py`](./get_state_probability.py).
+This script estimates the specific activities, as well as the errors and p-value, by using the ![equation](https://latex.codecogs.com/svg.image?\inline&space;\Delta&space;G^{\ddagger}) obtained from [Activation Energy Estimation Workflow](../../Activation-Energy-Estimation-Workflow) and the state probabilities obtained from [`get_state_probability.py`](./get_state_probability.py).
 - This script will generate a data file `dG_median.dat` that contains the median ![equation](https://latex.codecogs.com/svg.image?\inline&space;\Delta&space;G^{\ddagger}) obtained from [Activation Energy Estimation Workflow](https://git.psu.edu/obrien/yang_jiang/activation-energy-estimation-workflow) calculations. Only the states whose ![equation](https://latex.codecogs.com/svg.image?\inline&space;\Delta&space;G^{\ddagger}) are evaluated can be printed into this file.
 - It will also create `*_SA.dat` file for each mutant that contains the time serial of the specific activity (SA), 95%CI of SA, normalized specific activity (SA*) and 95%CI of SA*. Note that the 95% CIs here is estimated by using the bootstrapped state probabilities, which is different with the 95%CI of the last SAs that are printed on the command line.
 
@@ -7,7 +7,7 @@ This script estimates the specific activities, as well as the errors and p-value
 | ------ | ------ | ------ |
 | `numpy` | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/calc_specific_activity.py). 
+Source code can be found [here](../blob/master/Analysis_protocol/calc_specific_activity.py). 
 
 #### 2. Syntax
 ```bash
