@@ -5,7 +5,7 @@ An automated script to find the optimized *n*<sub>scale</sub> for each domain/in
 | ------ | ------ | ------ |
 | None | [`create_cg_protein_model.py`](create_cg_protein_model.py)<br>[`parse_cg_prm.py`](parse_cg_prm.py)<br>[`calc_native_contact_fraction.pl`](calc_native_contact_fraction.pl) | [`Stride`](http://webclu.bio.wzw.tum.de/stride/) |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/CG_protein_parameterization/opt_nscal.pl). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/opt_nscal).
+Source code can be found [here](../blob/master/CG_protein_parameterization/opt_nscal.pl). A demo of this script can be found [here](../tree/master/example/opt_nscal).
 
 #### 2. Syntax
 ```bash
