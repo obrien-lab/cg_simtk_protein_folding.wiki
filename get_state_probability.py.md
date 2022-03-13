@@ -7,7 +7,7 @@ This script gets the state probabilities from the metastable state discrete traj
 | ------ | ------ | ------ |
 | `numpy` | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/get_state_probability.py). 
+Source code can be found [here](../blob/master/Analysis_protocol/get_state_probability.py). 
 
 #### 2. Syntax
 ```bash
