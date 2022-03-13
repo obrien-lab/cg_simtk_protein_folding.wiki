@@ -1,5 +1,5 @@
 #### 1. Introduction
-This script creates the CG model[^1], including .psf, .top and .cor files, for those re-orientated subunits produced by [`fix_orein_50S_pdb.py`](fix_orein_50S_pdb.py) or [`fix_orein_60S_pdb.py`](fix_orein_60S_pdb.py).
+This script creates the CG model[[1]](#1), including .psf, .top and .cor files, for those re-orientated subunits produced by [`fix_orein_50S_pdb.py`](fix_orein_50S_pdb.py) or [`fix_orein_60S_pdb.py`](fix_orein_60S_pdb.py).
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
@@ -17,6 +17,6 @@ create_cg_ribosome_model.py
   [--help | -h] Print help information
 ```
 #### 3. Reference
-[^1]: O’Brien, E. P., Christodoulou, J., Vendruscolo, M., & Dobson, C. M. (2012). Trigger factor slows co-translational folding through kinetic trapping while sterically protecting the nascent chain from aberrant cytosolic interactions. Journal of the American Chemical Society, 134(26), 10920-10932. https://doi.org/10.1021/ja302305u
+<a id="1">[1]</a>: O’Brien, E. P., Christodoulou, J., Vendruscolo, M., & Dobson, C. M. (2012). Trigger factor slows co-translational folding through kinetic trapping while sterically protecting the nascent chain from aberrant cytosolic interactions. Journal of the American Chemical Society, 134(26), 10920-10932. https://doi.org/10.1021/ja302305u
 
 
