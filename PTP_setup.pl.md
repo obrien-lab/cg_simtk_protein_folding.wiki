@@ -5,7 +5,7 @@ An automated script to setup post-translation simulations after countinuous synt
 | ------ | ------ | ------ |
 | None | [`parse_cg_prm.py`](parse_cg_prm.py)<br>[`post_trans_single_run.py`](post_trans_single_run.py) | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Post_translational_folding/PTP_setup.pl). 
+Source code can be found [here](../blob/master/Post_translational_folding/PTP_setup.pl). 
 
 #### 2. Syntax
 ```bash
