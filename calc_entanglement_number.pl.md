@@ -6,9 +6,9 @@ This script is used to calculate ![equation](https://latex.codecogs.com/svg.imag
 | ------ | ------ | ------ |
 | None | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/calc_entanglement_number.pl). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/calc_entanglement_number).
+Source code can be found [here](../blob/master/Analysis_protocol/calc_entanglement_number.pl). A demo of this script can be found [here](../tree/master/example/calc_entanglement_number).
 
-:point_right: Some examples of misfolding protein structures with entanglements (noncovalent lassos) can be found [here](https://yuj179.github.io/topo_entanglements/).
+:point_right: Some examples of misfolding protein structures with entanglements (noncovalent lassos) can be found [here](https://obrien-lab.github.io/visualize_entanglements/).
 
 #### 2. Syntax
 ```bash
@@ -60,11 +60,11 @@ For a native contact (i, j) in a protein structure, the Cα trace from residue i
 
 For a given structure of a *N*-length protein and the native contact (i, j), the coordinates ![equation](https://latex.codecogs.com/svg.image?\inline&space;\boldsymbol{R}_l) and the gradient ![equation](https://latex.codecogs.com/svg.image?\inline&space;\mathrm{d}\boldsymbol{R}_l) of the point ![equation](https://latex.codecogs.com/svg.image?\inline&space;l) on the curves were calculated as (see Fig. 2)
 
-<img src="https://latex.codecogs.com/svg.image?\inline&space;\left\{&space;\begin{array}{lr}&space;\boldsymbol{R}_l&space;=&space;\frac{1}{2}(\boldsymbol{r}_l&space;+&space;\boldsymbol{r}_{l+1})&space;\\[2mm]&space;\mathrm{d}\boldsymbol{R}_l&space;=&space;\boldsymbol{r}_{l+1}&space;-&space;\boldsymbol{r}_l&space;&space;\end{array}&space;\right.&space;&space;" title="equation" /> (Eq. 1)
+<img src="https://latex.codecogs.com/svg.image?\inline&space;\left\{&space;\begin{array}{lr}&space;\boldsymbol{R}_l&space;=&space;\frac{1}{2}(\boldsymbol{r}_l&space;+&space;\boldsymbol{r}_{l+1})&space;\\[2mm]&space;\mathrm{d}\boldsymbol{R}_l&space;=&space;\boldsymbol{r}_{l+1}&space;-&space;\boldsymbol{r}_l&space;&space;\end{array}&space;\right.&space;&space;" title="equation" /> &nbsp;&nbsp;&nbsp;(Eq. 1)
 
 where ![equation](https://latex.codecogs.com/svg.image?\inline&space;\boldsymbol{r}_l) is the coordinates of the Cα atom in residue ![equation](https://latex.codecogs.com/svg.image?\inline&space;l). The linking numbers ![equation](https://latex.codecogs.com/svg.image?\inline&space;g_{\text{N}}(i,j)) and ![equation](https://latex.codecogs.com/svg.image?\inline&space;g_{\text{C}}(i,j)) can be calculated as
 
-<img src="https://latex.codecogs.com/svg.image?\inline&space;\left\{&space;\begin{array}{lr}&space;g_{\text{N}}(i,j)&space;=&space;\frac{1}{4\pi}&space;\sum_{m=6}^{i-5}&space;\sum_{n=i}^{j-1}&space;\frac{\boldsymbol{R}_m&space;-&space;\boldsymbol{R}_n}{{|\boldsymbol{R}_m&space;-&space;\boldsymbol{R}_n|}^3}&space;\cdot&space;(\mathrm{d}\boldsymbol{R}_m&space;\times&space;\mathrm{d}\boldsymbol{R}_n)&space;\\[4mm]&space;g_{\text{C}}(i,j)&space;=&space;\frac{1}{4\pi}&space;\sum_{m=i}^{j-1}&space;\sum_{n=j+4}^{N-6}&space;\frac{\boldsymbol{R}_m&space;-&space;\boldsymbol{R}_n}{{|\boldsymbol{R}_m&space;-&space;\boldsymbol{R}_n|}^3}&space;\cdot&space;(\mathrm{d}\boldsymbol{R}_m&space;\times&space;\mathrm{d}\boldsymbol{R}_n)&space;&space;\end{array}&space;\right.&space;&space;" title="equation" /> (Eq. 2)
+<img src="https://latex.codecogs.com/svg.image?\inline&space;\left\{&space;\begin{array}{lr}&space;g_{\text{N}}(i,j)&space;=&space;\frac{1}{4\pi}&space;\sum_{m=6}^{i-5}&space;\sum_{n=i}^{j-1}&space;\frac{\boldsymbol{R}_m&space;-&space;\boldsymbol{R}_n}{{|\boldsymbol{R}_m&space;-&space;\boldsymbol{R}_n|}^3}&space;\cdot&space;(\mathrm{d}\boldsymbol{R}_m&space;\times&space;\mathrm{d}\boldsymbol{R}_n)&space;\\[4mm]&space;g_{\text{C}}(i,j)&space;=&space;\frac{1}{4\pi}&space;\sum_{m=i}^{j-1}&space;\sum_{n=j+4}^{N-6}&space;\frac{\boldsymbol{R}_m&space;-&space;\boldsymbol{R}_n}{{|\boldsymbol{R}_m&space;-&space;\boldsymbol{R}_n|}^3}&space;\cdot&space;(\mathrm{d}\boldsymbol{R}_m&space;\times&space;\mathrm{d}\boldsymbol{R}_n)&space;&space;\end{array}&space;\right.&space;&space;" title="equation" /> &nbsp;&nbsp;&nbsp;(Eq. 2)
 
 where we excluded the first 5 points on the N-terminal curve, last 5 points on the C-terminal curve and 4 points before and after the native contact for the purpose of eliminating the error induced by both the high flexibility and contiguity of those tails. The above integrations yield two non-integers, therefore the total linking number for a native contact (i, j) was approximately estimated as ![equation](https://latex.codecogs.com/svg.image?\inline&space;g(i,j)&space;=&space;\text{round}(g_{\text{N}}(i,j))&space;+&space;\text{round}(g_{\text{C}}(i,j))). 
 
@@ -82,7 +82,7 @@ a, The observed maximum ![equation](https://latex.codecogs.com/svg.image?\inline
 ##### 4.2. Order parameter ![equation](https://latex.codecogs.com/svg.image?\inline&space;G) used to capture entanglement change within a given structure
 We developed an order parameter ![equation](https://latex.codecogs.com/svg.image?\inline&space;G) that reflects the extent of the topological entanglement changes in a given structure compared with the native structure. ![equation](https://latex.codecogs.com/svg.image?\inline&space;G) can be calculated as
 
-<img src="https://latex.codecogs.com/svg.image?\inline&space;G&space;=&space;\frac{1}{M}&space;\sum_{(i,j)}&space;\Theta((i,j)&space;\in&space;nc&space;\&space;\mathrm{and\&space;not}\&space;&space;g(i,j)&space;=&space;g^{\text{native}}(i,j))&space;&space;" title="equation" /> (Eq. 3)
+<img src="https://latex.codecogs.com/svg.image?\inline&space;G&space;=&space;\frac{1}{M}&space;\sum_{(i,j)}&space;\Theta((i,j)&space;\in&space;nc&space;\&space;\mathrm{and\&space;not}\&space;&space;g(i,j)&space;=&space;g^{\text{native}}(i,j))&space;&space;" title="equation" /> &nbsp;&nbsp;&nbsp;(Eq. 3)
 
 where ![equation](https://latex.codecogs.com/svg.image?\inline&space;(i,&space;j)) is one of the native contacts in the native structure; ![equation](https://latex.codecogs.com/svg.image?\inline&space;nc) is the set of native contacts in the current structure; ![equation](https://latex.codecogs.com/svg.image?\inline&space;g(i,j)) and ![equation](https://latex.codecogs.com/svg.image?\inline&space;g^{\text{native}}(i,j)) are the total linking numbers of the native contact (i, j) in the current and native structures, respectively; ![equation](https://latex.codecogs.com/svg.image?\inline&space;M) is the total number of native contacts in the native structure and the selection function ![equation](https://latex.codecogs.com/svg.image?\inline&space;\Theta) equals 1 when the condition is true and equals 0 when it is false.
 
