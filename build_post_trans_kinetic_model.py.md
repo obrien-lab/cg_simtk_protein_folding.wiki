@@ -9,7 +9,7 @@ This script assigns the metastable states on the post-translational trajectories
 | ------ | ------ | ------ |
 | [`mdtraj`](http://mdtraj.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`pyemma`](http://emma-project.org/latest/)<br>[`msmtools`](https://msmtools.readthedocs.io/en/latest/) | [`backmap.py`](./backmap.py) | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/build_post_trans_kinetic_model.py). 
+Source code can be found [here](../blob/master/Analysis_protocol/build_post_trans_kinetic_model.py). 
 
 #### 2. Syntax
 ```bash
