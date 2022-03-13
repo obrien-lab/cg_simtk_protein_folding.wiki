@@ -62,13 +62,8 @@ if_sample = 1
 ```
 
 #### 5. Workflow
-```mermaid
-graph TD;
-  A[Order parameters Q and G] -->|k-means clustering| B(Discrete trajectories of microstates)
-  B-->|Markov state modeling and PCCA+| C(Discrete trajectories of metastable states)
-  C-->|Sampling| D(Representative structures)
-  D-->|Visualization| E[All-atom representative structures with entanglements highlighted]
-```
+
+![workflow](https://mermaid.ink/svg/pako:eNp9kc1OwzAMgF_FymmI9QWKhLS1EyfEzxCXdQfTeG1YfionGYJ17447DYkLHCJZ8efPdnJUbdCkStUxDj281DeNB1hsHlgTw4CMjhJxhCdAr-FuC0VxO-4LR-gjtDZHyRrfjbCc1Sa2LDQkxndqU2BDEcIOnGk5xISJ4tWkX06Oe-R9OMD5GpwMYUVzbvJYVYvrEap_hJRQCt8swS9tNWnX6AZ7HqiePdPAFMkLYg4TyrlNmS94PeGvJma05kuI4EdYbRbWFpiCA_6rGD5M6mFK-M6SkyBCb7reykmkt2quHLFDo-VZj1OnRqVewEaVEmraYbapUY0_CZoHLQustJHtVLlDG2muMKew_vStKqUr_UC1Qfkld6FO3yOVnns)
 
 
 
