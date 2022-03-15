@@ -5,7 +5,7 @@ This script converts the Charmm parameter .prm file of a C&alpha;-sidechain mode
 | ------ | ------ | ------ |
 | `lxml`<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html) | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Backmapping/parse_cg_cacb_prm.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/parse_cg_cacb_prm).
+Source code can be found [here](../blob/master/Backmapping/parse_cg_cacb_prm.py). A demo of this script can be found [here](../tree/master/example/parse_cg_cacb_prm).
 
 #### 2. Syntax
 ```bash
