@@ -7,7 +7,7 @@ This script estimates the [Jensen-Shannon divergence (JSD)](https://en.wikipedia
 | ------ | ------ | ------ |
 | `scipy` | None | None |
 
-Source code can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/blob/master/Analysis_protocol/post_trans_JS_divergence.py). A demo of this script can be found [here](https://git.psu.edu/yuj179/cg_simtk_protain_folding/-/tree/master/example/post_trans_JS_divergence).
+Source code can be found [here](../blob/master/Analysis_protocol/post_trans_JS_divergence.py). A demo of this script can be found [here](../tree/master/example/post_trans_JS_divergence).
 
 #### 2. Syntax
 ```bash
