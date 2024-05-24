@@ -5,7 +5,7 @@ This script runs continuous synthesis protocol (CSP) for a CG protein on a CG ri
 | ------ | ------ | ------ |
 | [`openmm`](http://openmm.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html) | [`parse_cg_prm.py`](./parse_cg_prm.py)<br>[`ribosome_traffic`](./ribosome_traffic) | None |
 
-Source code can be found [here](../blob/master/Continuous_synthesis_protocol/continuous_synthesis_v6.py). A demo of this script can be found [here](../tree/master/example/continuous_synthesis).
+Source code can be found [here](../blob/master/Continuous_synthesis_protocol/continuous_synthesis_v7.py). Example input files can be found [here](https://github.com/obrien-lab/avoid-misfolding-into-non-covalent-lasso-entanglements-using-small-molecule-drugs).
 
 #### 2. Syntax
 ```bash

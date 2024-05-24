@@ -6,7 +6,7 @@ This is an updated version of [`post_trans_single_run.py`](post_trans_single_run
 | ------ | ------ | ------ |
 | [`openmm`](http://openmm.org/)<br>[`parmed`](http://parmed.github.io/ParmEd/html/index.html)<br>[`mdtraj`](http://mdtraj.org/) | None | None |
 
-Source code can be found [here](../blob/master/Post_translational_folding/post_trans_single_run_v2.py). 
+Source code can be found [here](../blob/master/Post_translational_folding/post_trans_single_run_v2.py). Example input files can be found [here](https://github.com/obrien-lab/avoid-misfolding-into-non-covalent-lasso-entanglements-using-small-molecule-drugs).
 
 #### 2. Syntax
 ```bash
