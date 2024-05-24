@@ -1,6 +1,6 @@
 #### 1. Introduction
 This script is used to run a single trajectory of post-translational folding. User can specify a simulation time limit or a threshold to control the termination of the post-translational folding. 
-This is an updated version of [`post_trans_single_run.py`](post_trans_single_run.py). Compatible with the updated CSP code [`continuous_synthesis_v7.py`](continuous_synthesis_v7.py). Interactions between nascent chain and small molecule is enabled.
+This is an updated version of [`post_trans_single_run.py`](post_trans_single_run.py). Compatible with the updated CSP code [`continuous_synthesis_v7.py`](continuous_synthesis_v7.py). Interactions between nascent chain and other molecules is enabled.
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
@@ -13,6 +13,7 @@ Source code can be found [here](../blob/master/Post_translational_folding/post_t
 post_trans_single_run_v2.py <psf file> <ncrst file> <prm file> <temperature> <# CPUs> <outname> <random seed> <simulation step> <secondary_structure_def> <Q_threshold> <native cor> [<use_gpu>] [<restraint radius>]
   <psf file> The psf file for your CG protein or protein-ligand complex.
   <ncrst file> The restart file for the protein (or protein-ligand) structure after dissociated from the ribosome. This includes coordinates and velocities.
+               Alternatively, a Charmm cor file can also be read. A warning will be thrown out saying there is no velocities found, and then the velocities will be randomly assigned based on the temperature.
   <prm file> The OpenMM xml file of your force field.
   <temperature> Temperature in Kelvin for the simulation.
   <# CPUs> Number of CPU processors. If GPU is enabled, ppn will be automatically set as 1.
