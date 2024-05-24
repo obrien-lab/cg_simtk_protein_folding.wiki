@@ -1,5 +1,5 @@
 #### 1. Introduction
-This script runs temperature quenching simulation where the system is first heated to a very high temperature (usually 800 K) quickly to make protein totally unfolded and then cooled down to the physiological temperature to moniter the refolding of the protein. This simulation is parallelized using multiple CPU processors. Simulations will be automatically terminated when the protein reaches the native state. 
+This script runs temperature quenching simulation where the system is first heated to a very high temperature (usually 800 K) quickly to make protein totally unfolded and then cooled down to the physiological temperature to moniter the refolding of the protein. This simulation is parallelized using CPU processors and can also be run on GPUs. Simulations can be automatically terminated when the protein reaches the native state (Q threshold). 
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
@@ -16,7 +16,7 @@ temperature_quenching.py
 #### 3. Parameters in Control file
 | Keywords | Type | Intepretation |
 | ------ | ------ | ------ |
-| use_gpu | 0 or 1 | Use CUDA platform to run CSP if equals 1; Use CPU platform to run CSP if equals 0 |
+| use_gpu | 0 or 1 | Use CUDA platform to run simulations if equals 1; Use CPU platform to run simulations if equals 0 |
 | tpn | int | Total number of CPU processors. <br>:warning: When you use GPU, `tpn = 1` will run trajectories one by one. Set *tpn* > 1 will run *tpn*/*ppn* trajectories simultaneously on *tpn*/*ppn* GPUs. Make sure the number of GPUs you request is identical to *tpn*/*ppn*. |
 | ppn | int | Number of CPU processors used for each trajectory. <br>:warning: When you use GPUs, `ppn = 1` is recommonded. |
 | num_traj | int | Total number of trajectories used in this simulation. Note that *num_traj* can be larger than *tpn* / *ppn*, in which case the trajectories that don't have CPU processors allocated will wait in a queue. |
