@@ -1,5 +1,5 @@
 #### 1. Introduction
-This script runs continuous synthesis protocol (CSP) for a CG protein on a CG ribosome. Both CPU and CUDA platforms are supported.
+This script runs continuous synthesis protocol (CSP) for a CG protein on a CG ribosome. It also allows to simulate the system with small molecule present. Both CPU and CUDA platforms are supported.
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
@@ -9,7 +9,7 @@ Source code can be found [here](../blob/master/Continuous_synthesis_protocol/con
 
 #### 2. Syntax
 ```bash
-continuous_synthesis_v6.py
+continuous_synthesis_v7.py
   --ctrlfile | -f <CSP.ctrl> Control file for continuous synthesis
   [--help | -h] Print help information
 ```

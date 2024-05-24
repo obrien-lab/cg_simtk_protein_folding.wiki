@@ -1,6 +1,6 @@
 #### 1. Introduction
 This script is used to run a single trajectory of post-translational folding. User can specify a simulation time limit or a threshold to control the termination of the post-translational folding. 
-This is an updated version of [`post_trans_single_run.py`](post_trans_single_run.py.md). Compatible with the updated CSP code [`continuous_synthesis_v7.py`](continuous_synthesis_v7.py.md). Interactions between nascent chain and small molecule is enabled.
+This is an updated version of [`post_trans_single_run.py`](../post_trans_single_run.py). Compatible with the updated CSP code [`continuous_synthesis_v7.py`](../continuous_synthesis_v7.py). Interactions between nascent chain and small molecule is enabled.
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
