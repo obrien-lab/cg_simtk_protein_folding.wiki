@@ -1,5 +1,5 @@
 #### 1. Introduction
-This script is used to run a single trajectory of post-translational folding. User can specify a walltime or a threshold to control the termination of the post-translational folding.
+This script is used to run a single trajectory of post-translational folding. User can specify a walltime or a threshold to control the termination of the post-translational folding. Compatible with the updated CSP code [`continuous_synthesis_v6.py`](continuous_synthesis_v6.py.md).
 
 | Required Module | Required Script | Required Software |
 | ------ | ------ | ------ |
@@ -26,7 +26,7 @@ post_trans_single_run.py <psffile> <corfile> <prmfile> <temp> <ppn> <outname> <r
 ```
 
 #### 3. Example
-To run a post-translation simulation for a protein, you need to obtain the velocity file and final protein structure from [continuous synthesis](continuous_synthesis_v6.py). Note that the timestep in the simulation is 0.015 ps.
+To run a post-translation simulation for a protein, you need to obtain the velocity file and final protein structure from [continuous synthesis (v6)](continuous_synthesis_v6.py). Note that the timestep in the simulation is 0.015 ps.
 - To run a post-translation simulation for CAT III using 4 CPUs for maxmum 923515000 steps with a Q threshold 0.9028:
 ```bash
 post_trans_single_run.py ../setup/3cla_m_clean_ca.psf prot_l213_dissociation_final.cor ../setup/3cla_m_clean_nscal1_fnn1_go_bt.xml 310 4 traj_1_1 7659569 prot_l213_dissociation_final.vel 923515000 ../setup/secondary_struc_defs.txt 0.9028 ../setup/3cla_m_clean_ca.cor

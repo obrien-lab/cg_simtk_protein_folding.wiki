@@ -16,17 +16,20 @@ temperature_quenching.py
 #### 3. Parameters in Control file
 | Keywords | Type | Intepretation |
 | ------ | ------ | ------ |
-| tpn | int | Total number of CPU processors used in this simulation |
-| ppn | int | Number of CPU processors used in running one trajectory |
+| use_gpu | 0 or 1 | Use CUDA platform to run CSP if equals 1; Use CPU platform to run CSP if equals 0 |
+| tpn | int | Total number of CPU processors. <br>:warning: When you use GPU, `tpn = 1` will run trajectories one by one. Set *tpn* > 1 will run *tpn*/*ppn* trajectories simultaneously on *tpn*/*ppn* GPUs. Make sure the number of GPUs you request is identical to *tpn*/*ppn*. |
+| ppn | int | Number of CPU processors used for each trajectory. <br>:warning: When you use GPUs, `ppn = 1` is recommonded. |
 | num_traj | int | Total number of trajectories used in this simulation. Note that *num_traj* can be larger than *tpn* / *ppn*, in which case the trajectories that don't have CPU processors allocated will wait in a queue. |
 | psf | string | Path to the .psf file of your CG ptotein |
 | top | string | Path to the .top file of your CG ptotein |
 | param | string | Path to the .prm file of your CG ptotein |
 | starting_strucs | string | Path to the .cor file of your starting structure |
-| nsteps_equil | int | Number of simulation steps run in the equilibration phase |
+| nsteps_equil | int | Number of simulation steps run in the equilibration phase. Default 4000000, i.e., 60 ns.|
 | temp_equil | float | Temperature (in K) set in the equilibration phase. Use a high temperature like 800 K to force the protein totally unfolded. |
+| nsteps_prod | int | Number of simulation steps run in the production phase. Default 6667000, i.e., 100 ns. |
 | temp_prod | float | Temperature (in K) set in the production phase. Use a physiological temperature like 310 K to monitor the protein refolding. |
-| Q_threshold | float | Threshold of the fraction of native contacts (Q) to identify the native state. Simulation will be terminated when Q persistently higher than *Q_threshold* for 150 ps. |
+| nsteps_save | int | Number of simulation steps to save a frame in the trajectory. Default 1000. |
+| Q_threshold | float | Threshold of the fraction of native contacts (Q) to identify the native state. If the total simulation steps `nsteps_prod` is not reached, simulation will be terminated when Q persistently higher than *Q_threshold* for 750 ps. |
 | secondary_structure_def | string | Path to a file contains the secondary structure definition. <br>The format of this file is: "idx start_resid end_resid". |
 | log_file | string | Path to the log file you want to create |
 | restart | 0 or 1 | Switch to restart temperature quenching simulations when it equals 1. The script will automatically detect which trajectory is uncompleted and will rerun the simulation for those uncompleted trajectories. |

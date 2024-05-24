@@ -22,10 +22,12 @@ This is the home page of the wiki. Please click the following links to see the h
    - [gen_ribosome_FF.py](gen_ribosome_FF.py)
 - Continuous_synthesis_protocol/
    - [continuous_synthesis_v6.py](continuous_synthesis_v6.py)
+   - [continuous_synthesis_v7.py](continuous_synthesis_v7.py)
    - [ribosome_traffic](ribosome_traffic)
    - [visualize_cont_synth.py](visualize_cont_synth.py)
 - Post_translational_folding/
    - [post_trans_single_run.py](post_trans_single_run.py)
+   - [post_trans_single_run_v2.py](post_trans_single_run_v2.py)
    - [PTP_setup.pl](PTP_setup.pl)
 - Backmapping/
    - [backmap.py](backmap.py)
