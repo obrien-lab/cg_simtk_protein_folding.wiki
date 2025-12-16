@@ -1,0 +1,1 @@
+:warning: This script uses the updated [calc_entanglement_number_v2.pl](calc_entanglement_number_v2.pl) to compute ![equation](https://latex.codecogs.com/svg.image?\inline&space;G) vs. time. Reference [here](calc_cont_synth_G_vs_T.py) for the usage.
