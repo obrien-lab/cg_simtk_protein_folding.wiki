@@ -1,0 +1,8 @@
+:warning: This script uses an updated method to compute ![equation](https://latex.codecogs.com/svg.image?\inline&space;G) vs. time for a given C-alpha protein structure/trajectory. Reference [here](calc_entanglement_number.pl) for the usage.
+
+#### 1. Updated Method
+The parameter ![equation](https://latex.codecogs.com/svg.image?\inline&space;G) quantified deviations in entanglement relative to the native structure:
+
+<img src="https://latex.codecogs.com/svg.image?G=\frac{1}{2N}\sum_{\left ( i, j \right )\in nc}^{}\left ( \textbf{1}\left [ g_N\left ( i,j \right )\neq g_N^{native}\left ( i,j \right ) \right ] +  \textbf{1}\left [ g_C\left ( i,j \right )\neq g_C^{native}\left ( i,j \right ) \right ] \right )" title="equation" /> &nbsp;&nbsp;&nbsp;(Eq. 1)
+
+where ![equation](https://latex.codecogs.com/svg.image?\inline&space;\left ( i, j \right )) is a pair of residues forming a native contact (![equation](https://latex.codecogs.com/svg.image?\inline&space;nc)) in the structure being evaluated; ![equation](https://latex.codecogs.com/svg.image?\inline&space;g\left ( i,j \right )) and ![equation](https://latex.codecogs.com/svg.image?\inline&space;g^{native}\left ( i,j \right )) represent the linking numbers of contact ![equation](https://latex.codecogs.com/svg.image?\inline&space;\left ( i, j \right )) in the testing and native structures, respectively, estimated using a discrete version of Gauss double integration. The integral values were rounded based on a 0.6 threshold (e.g., 0.5 → 0, -1.7 → -2). The subscripts N and C refer to the N- and C-terminal threads, respectively. ![equation](https://latex.codecogs.com/svg.image?\inline&space;N) is the total number of native contacts in the native structure.
