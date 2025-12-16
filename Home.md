@@ -36,6 +36,7 @@ This is the home page of the wiki. Please click the following links to see the h
    - [get_Ep_from_dcd.py](get_Ep_from_dcd.py)
    - [calc_native_contact_fraction.pl](calc_native_contact_fraction.pl)
    - [calc_entanglement_number.pl](calc_entanglement_number.pl)
+   - [calc_entanglement_number_v2.pl](calc_entanglement_number_v2.pl)
    - [calc_chirality_number.pl](calc_chirality_number.pl)
    - [find_chg_ent.py](find_chg_ent.py)
    - [find_representative_chg_ent.py](find_representative_chg_ent.py)
