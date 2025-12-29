@@ -7,6 +7,8 @@ This script calculates Q vs. time for a given post-translational folding traject
 
 Source code can be found [here](../blob/master/Analysis_protocol/calc_native_contact_fraction.pl). A demo of this script can be found [here](../tree/master/example/calc_native_contact_fraction).
 
+:warning: This script was updated on December 29, 2025, to fix a bug that caused intra-domain interactions to be undercounted when a domain consists of discrete peptide segments. The original version is unaffected for domains composed of a single segment. We recommend using the updated version for Q calculations.
+
 #### 2. Syntax
 ```bash
 perl calc_native_contact_fraction.pl
